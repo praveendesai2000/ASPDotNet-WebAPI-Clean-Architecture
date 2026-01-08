@@ -1,0 +1,360 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\dtos\\orderupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\dtos\\orderupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\dtos\\orderreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\dtos\\orderreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\dtos\\orderitemreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\dtos\\orderitemreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\dtos\\orderitemcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\dtos\\orderitemcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\dtos\\ordercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\dtos\\ordercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\migrations\\20260108140658_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\migrations\\20260108140658_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\services\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\services\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\services\\iservices\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\services\\iservices\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\repositories\\repository\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\repositories\\repository\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\repositories\\irepository\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\repositories\\irepository\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\aspdotnetwebapirestorent.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|c:\\users\\user\\source\\repos\\aspdotnetwebapirestorent\\aspdotnetwebapirestorent\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43BD7347-0FA8-4A15-8F4E-01DFCE30D329}|ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj|solutionrelative:aspdotnetwebapirestorent\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\DTOs\\OrderCreateDto.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\DTOs\\OrderCreateDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\DTOs\\OrderCreateDto.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\DTOs\\OrderCreateDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:36:11.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderItemCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\DTOs\\OrderItemCreateDto.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\DTOs\\OrderItemCreateDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\DTOs\\OrderItemCreateDto.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\DTOs\\OrderItemCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:37:03.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderItemReadDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\DTOs\\OrderItemReadDto.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\DTOs\\OrderItemReadDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\DTOs\\OrderItemReadDto.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\DTOs\\OrderItemReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:37:44.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderReadDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\DTOs\\OrderReadDto.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\DTOs\\OrderReadDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\DTOs\\OrderReadDto.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\DTOs\\OrderReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:38:23.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\DTOs\\OrderUpdateDto.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\DTOs\\OrderUpdateDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\DTOs\\OrderUpdateDto.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\DTOs\\OrderUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:39:02.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\appsettings.json",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\appsettings.json",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T13:59:31.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Services\\IServices\\IOrderService.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\Services\\IServices\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Services\\IServices\\IOrderService.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\Services\\IServices\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:57:59.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Services\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\Services\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Services\\Services\\OrderService.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\Services\\Services\\OrderService.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAQwIkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:58:25.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Program.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Program.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:59:08.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260108140658_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Migrations\\20260108140658_Initial.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\Migrations\\20260108140658_Initial.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Migrations\\20260108140658_Initial.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\Migrations\\20260108140658_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T14:06:58.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Repositories\\Repository\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\Repositories\\Repository\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Repositories\\Repository\\OrderRepository.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\Repositories\\Repository\\OrderRepository.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAQwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:46:46.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Models\\Order.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:42:14.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Repositories\\IRepository\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\Repositories\\IRepository\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Repositories\\IRepository\\IOrderRepository.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\Repositories\\IRepository\\IOrderRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:45:58.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Models\\Product.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:43:28.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Models\\OrderItem.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:42:51.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Models\\Customer.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:41:34.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAQwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:40:12.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ASPDotNetWebAPIRestorent",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-08T13:39:31.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:35:05.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "ASPDotNetWebAPIRestorent\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ASPDotNetWebAPIRestorent\\ASPDotNetWebAPIRestorent\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "ASPDotNetWebAPIRestorent\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T13:33:24.742Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
